@@ -1,6 +1,5 @@
 ### Hi, I’m @Penguin1ce<img src="https://images.muzimi.org/img/index/%E9%BC%93%E6%8E%8C.webp" alt="sticker" width="40" />
 Backend Developer | Go / Agent / Server<br>
-CQU | School of Big Data and Software Engineering<br>
 Apple  | iOS Development / Apple Fans
 
 ---
